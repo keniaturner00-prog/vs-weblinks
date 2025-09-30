@@ -1,4 +1,4 @@
-# VS WebLinks
+exclude#bugsVS WebLinks
 
 An extension for Visual Studio that enables you to quickly copy a link to a
 selection in a file hosted in a remote Git repository.
